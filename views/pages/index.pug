@@ -1,0 +1,18 @@
+extends /layout/default.pug
+
+include /widgets/example-card.pug
+
+block title
+  | Pug & SCSS template
+
+block body-main
+  main.main
+    h1.main__title Hello, template!
+    p.main__text
+      | Edit any
+      code  .pug
+      |  or
+      code  .scss
+      |  file and just refresh the browser — everything is compiled on the fly.
+
+    +example-card("Example card", "This page is rendered from views/pages/index.pug using the example-card mixin from views/widgets/example-card.pug.").main__example-card

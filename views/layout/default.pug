@@ -1,0 +1,15 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(content="width=device-width, initial-scale=1.0" name="viewport")
+    title: block title
+    link(href="/css/style.css" type="text/css" rel="stylesheet")
+  body.body
+    header.header
+      h1.header__title Pug & SCSS template
+
+    block body-main
+
+    footer.footer
+      div Copyright © #{new Date().getFullYear()}
